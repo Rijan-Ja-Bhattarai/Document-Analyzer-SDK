@@ -1,0 +1,17 @@
+{
+  "installationFolder": "/home/axelkyu/AndroidStudioProjects/DocumentAnalyzer/opencv-android/build/intermediates/prefab_package/release/prefab",
+  "gradlePath": ":opencv-android",
+  "packageInfo": {
+    "packageName": "opencv-android",
+    "packageSchemaVersion": 2,
+    "packageDependencies": [],
+    "modules": [
+      {
+        "moduleName": "opencv_jni_shared",
+        "moduleHeaders": "/home/axelkyu/AndroidStudioProjects/DocumentAnalyzer/opencv-android/native/jni/include",
+        "moduleExportLibraries": [],
+        "abis": []
+      }
+    ]
+  }
+}
