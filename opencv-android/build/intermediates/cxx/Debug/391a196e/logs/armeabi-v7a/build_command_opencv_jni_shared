@@ -1,0 +1,4 @@
+/home/axelkyu/Android/Sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /home/axelkyu/AndroidStudioProjects/DocumentAnalyzer/opencv-android/.cxx/Debug/391a196e/armeabi-v7a \
+  opencv_jni_shared

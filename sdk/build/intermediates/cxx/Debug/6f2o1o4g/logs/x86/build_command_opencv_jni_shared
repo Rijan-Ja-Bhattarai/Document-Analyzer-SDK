@@ -1,0 +1,4 @@
+/home/axelkyu/Android/Sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /home/axelkyu/AndroidStudioProjects/DocumentAnalyzer/sdk/.cxx/Debug/6f2o1o4g/x86 \
+  opencv_jni_shared

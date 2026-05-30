@@ -27,7 +27,6 @@ import org.opencv.utils.Converters;
 
 public class Imgproc {
 
-    public static final float laplacian = ;
     private static final int
             IPL_BORDER_CONSTANT = 0,
             IPL_BORDER_REPLICATE = 1,
